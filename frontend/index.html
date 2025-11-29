@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akıllı Fabrika</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+        }
+        
+        .status {
+            display: inline-block;
+            background: #10b981;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            margin: 20px 0;
+            font-weight: bold;
+        }
+        
+        .info {
+            color: #666;
+            line-height: 1.8;
+            margin: 20px 0;
+        }
+        
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+            margin-top: 30px;
+        }
+        
+        .service {
+            background: #f3f4f6;
+            padding: 15px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+        
+        .service:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .service-name {
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+        
+        .service-status {
+            color: #10b981;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏭 Akıllı Fabrika</h1>
+        <div class="status">✓ Sistem Aktif</div>
+        <div class="info">
+            <p>Tüm servisler başarıyla çalışıyor.</p>
+            <p>Docker ortamınız hazır!</p>
+        </div>
+        
+        <div class="services">
+            <div class="service">
+                <div class="service-name">PostgreSQL</div>
+                <div class="service-status">● Online</div>
+            </div>
+            <div class="service">
+                <div class="service-name">Redis</div>
+                <div class="service-status">● Online</div>
+            </div>
+            <div class="service">
+                <div class="service-name">Mosquitto</div>
+                <div class="service-status">● Online</div>
+            </div>
+            <div class="service">
+                <div class="service-name">Backend</div>
+                <div class="service-status">● Online</div>
+            </div>
+            <div class="service">
+                <div class="service-name">Frontend</div>
+                <div class="service-status">● Online</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
